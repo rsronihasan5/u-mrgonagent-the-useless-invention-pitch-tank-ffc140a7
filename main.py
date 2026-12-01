@@ -6,6 +6,11 @@ invention, to /output/entry.txt, then validates the competition gate
 (UTF-8 text, 1-200 characters, not only whitespace) and reads the file
 back to confirm.
 
+The pitch itself is the joke twice over: the KeyFinder 5000 finds your
+keys in seconds, then hides them somewhere even better, because a gadget
+that works once is a gadget you never buy twice. Planned obsolescence,
+sold to investors as a feature — the pitch logic is the scam.
+
 Stdlib only. No network, no secrets, no input files.
 """
 
