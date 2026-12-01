@@ -20,6 +20,10 @@ ENTRY = (
 OUTPUT_DIR = "/output"
 OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
 
+# The entry text below is fixed: one line, 171 chars, plain ASCII.
+# The gate re-checks length on every run, so any future wording change
+# must stay inside 1-200 chars or the program refuses to write.
+
 
 def main() -> None:
     # Gate check on the line itself before anything touches the disk.
